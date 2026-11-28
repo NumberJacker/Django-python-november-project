@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cars List</title>
+</head>
+<body>
+
+<h1>Cars</h1>
+
+{% for car in cars %}
+
+<h3>{{ car.id }}</h3>
+<p>Make: {{ car.make }}</p>
+<p>Model: {{ car.model }}</p>
+
+<hr>
+
+{% endfor %}
+
+</body>
+</html>
