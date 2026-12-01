@@ -15,3 +15,13 @@ def base(request):
     }
 
     return render(request, 'cars.html', context)
+
+def base2(request):
+    cars = Cars.objects.all().values()
+    template = loader.get_template('cars.html')
+
+    context = {
+    'cars': cars
+    }
+
+    return HttpResponse(template.render(context, request))
